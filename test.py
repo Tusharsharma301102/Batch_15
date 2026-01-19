@@ -7,3 +7,6 @@ def fib(n):
         return n
     else:
         return fib(n-1) + fib(n-2)
+def test_23(name):
+    print(f "good morning{name}")
+    
